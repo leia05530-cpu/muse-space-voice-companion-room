@@ -1,0 +1,8 @@
+{
+  "description": "语音伙伴房间：角色聊天朗读、表情差分、Live2D风格立绘互动。",
+  "entry": "client/dist/index.html",
+  "name": "语音伙伴房间",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "voice-companion-room"
+}
